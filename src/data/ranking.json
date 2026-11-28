@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-11-27T23:00:42Z",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-28",
+  "generated_at": "2026-11-28T23:01:08Z",
+  "period_start": "2026-11-02",
+  "period_end": "2026-11-29",
   "items": [
     {
       "rank": 1,
       "slug": "2026-11-21-ai-trends",
-      "reason": "調達総額約1,195億ドルのAnthropic上場完了、AI資本競争の到達点を確認する一本",
+      "reason": "調達総額約1,195億ドルで完了したAnthropic上場は、AI業界の資金地図を塗り替える節目",
       "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-11-06-ai-trends",
-      "reason": "初の「Critical」判定、サイバー能力が安全審査を追い越し始めた転換点",
+      "reason": "初の「Critical」判定が出たGPT-6 Cyber、能力の伸びが安全審査を試す転換点",
       "previous_rank": 2
     },
     {
       "rank": 3,
       "slug": "2026-11-21-academia",
-      "reason": "標準ベンチが隠す文脈検索の弱点を示し、評価設計の前提を揺さぶる研究",
-      "previous_rank": 5
+      "reason": "標準ベンチが長文脈の弱さを隠すという指摘、モデル評価の前提を問い直す一本",
+      "previous_rank": 3
     },
     {
       "rank": 4,
       "slug": "2026-11-19-academia",
-      "reason": "重みの自己書き換えとCoT監視の揺らぎ、自己改善と安全性の緊張が具体化",
-      "previous_rank": 3
+      "reason": "自分の重みを書き換えるLLMとCoT監視の揺らぎ、自己改善と安全性の綱引きが見える",
+      "previous_rank": 4
     },
     {
       "rank": 5,
       "slug": "2026-11-15-ai-trends",
-      "reason": "ChatGPT Walletで代理購入が現実に、エージェントが実務へ踏み出す兆し",
-      "previous_rank": null
+      "reason": "エージェントが代わりに買い物するChatGPT Wallet、エージェントが実務に入る先触れ",
+      "previous_rank": 5
     }
   ]
 }
