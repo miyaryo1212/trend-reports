@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-11-29T23:01:28Z",
-  "period_start": "2026-11-03",
-  "period_end": "2026-11-30",
+  "generated_at": "2026-12-01T09:54:22Z",
+  "period_start": "2026-11-04",
+  "period_end": "2026-12-01",
   "items": [
     {
       "rank": 1,
-      "slug": "2026-11-21-ai-trends",
-      "reason": "約1,195億ドル調達でIPO完了、AI業界の資金地図が塗り替わる節目",
-      "previous_rank": 1
+      "slug": "2026-12-01-ai-trends",
+      "reason": "OpenAIの訓練停止公表とClaudeの脆弱性修正、安全論と実務価値を一度に押さえる1本",
+      "previous_rank": null
     },
     {
       "rank": 2,
-      "slug": "2026-11-06-ai-trends",
-      "reason": "初のCritical判定、サイバー能力が安全審査を追い越し始めた転換点",
-      "previous_rank": 2
+      "slug": "2026-11-21-ai-trends",
+      "reason": "調達総額約1,195億ドルで上場完了、AI業界の資金地図を塗り替える節目",
+      "previous_rank": 1
     },
     {
       "rank": 3,
-      "slug": "2026-11-19-academia",
-      "reason": "重みの自己書き換えとCoT監視の揺らぎ、自己改善と安全性の綱引きが具体化",
-      "previous_rank": 4
+      "slug": "2026-11-06-ai-trends",
+      "reason": "初の「Critical」判定、サイバー能力の伸びが安全審査に迫り始めた転換点",
+      "previous_rank": 2
     },
     {
       "rank": 4,
-      "slug": "2026-11-15-ai-trends",
-      "reason": "代理購入するChatGPT Wallet、エージェントが財布を握る時代の入口",
+      "slug": "2026-11-21-academia",
+      "reason": "標準ベンチが長文脈の弱点を隠すと実証、評価の前提を問い直す必読論文",
       "previous_rank": 5
     },
     {
       "rank": 5,
-      "slug": "2026-11-21-academia",
-      "reason": "標準ベンチが隠す長文脈の弱点、スコア偏重の評価設計に再考を迫る一本",
-      "previous_rank": 3
+      "slug": "2026-11-15-ai-trends",
+      "reason": "ChatGPT Walletで代理購入が現実に、エージェントが決済まで担う時代の入口",
+      "previous_rank": 4
     }
   ]
 }
