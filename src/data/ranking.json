@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-01T09:54:22Z",
-  "period_start": "2026-11-04",
-  "period_end": "2026-12-01",
+  "generated_at": "2026-12-01T23:01:14Z",
+  "period_start": "2026-11-05",
+  "period_end": "2026-12-02",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-01-ai-trends",
-      "reason": "OpenAIの訓練停止公表とClaudeの脆弱性修正、安全論と実務価値を一度に押さえる1本",
-      "previous_rank": null
+      "reason": "最上位モデルの訓練停止を公表、安全論が実際の開発判断を動かし始めた転換点",
+      "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-11-21-ai-trends",
-      "reason": "調達総額約1,195億ドルで上場完了、AI業界の資金地図を塗り替える節目",
-      "previous_rank": 1
+      "reason": "調達総額約1,195億ドルのAnthropic上場完了、AI業界の資金地図が塗り替わる節目",
+      "previous_rank": 2
     },
     {
       "rank": 3,
       "slug": "2026-11-06-ai-trends",
-      "reason": "初の「Critical」判定、サイバー能力の伸びが安全審査に迫り始めた転換点",
-      "previous_rank": 2
+      "reason": "初の「Critical」判定、サイバー能力の伸びが安全審査に迫り始めた警鐘",
+      "previous_rank": 3
     },
     {
       "rank": 4,
       "slug": "2026-11-21-academia",
-      "reason": "標準ベンチが長文脈の弱点を隠すと実証、評価の前提を問い直す必読論文",
-      "previous_rank": 5
+      "reason": "標準ベンチでは測れない弱点を64回の事前学習で実証、評価設計を見直すきっかけに",
+      "previous_rank": 4
     },
     {
       "rank": 5,
       "slug": "2026-11-15-ai-trends",
-      "reason": "ChatGPT Walletで代理購入が現実に、エージェントが決済まで担う時代の入口",
-      "previous_rank": 4
+      "reason": "代理購入するChatGPT Wallet、エージェントが決済まで担う段階に踏み込んだ",
+      "previous_rank": 5
     }
   ]
 }
