@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-01T23:01:14Z",
-  "period_start": "2026-11-05",
-  "period_end": "2026-12-02",
+  "generated_at": "2026-12-02T23:01:24Z",
+  "period_start": "2026-11-06",
+  "period_end": "2026-12-03",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-01-ai-trends",
-      "reason": "最上位モデルの訓練停止を公表、安全論が実際の開発判断を動かし始めた転換点",
+      "reason": "訓練停止の公表で、安全論が実際の開発判断に及んだ転換点",
       "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-11-21-ai-trends",
-      "reason": "調達総額約1,195億ドルのAnthropic上場完了、AI業界の資金地図が塗り替わる節目",
+      "reason": "調達総額約1,195億ドルの上場完了、AI業界の資金地図が塗り替わる節目",
       "previous_rank": 2
     },
     {
       "rank": 3,
       "slug": "2026-11-06-ai-trends",
-      "reason": "初の「Critical」判定、サイバー能力の伸びが安全審査に迫り始めた警鐘",
+      "reason": "初のCritical判定、サイバー能力が安全審査を追い越し始めた兆候",
       "previous_rank": 3
     },
     {
       "rank": 4,
-      "slug": "2026-11-21-academia",
-      "reason": "標準ベンチでは測れない弱点を64回の事前学習で実証、評価設計を見直すきっかけに",
-      "previous_rank": 4
+      "slug": "2026-12-03-codex-openai",
+      "reason": "BedrockでGPT-6が使えるようになり、企業導入の障壁が大きく下がる",
+      "previous_rank": null
     },
     {
       "rank": 5,
-      "slug": "2026-11-15-ai-trends",
-      "reason": "代理購入するChatGPT Wallet、エージェントが決済まで担う段階に踏み込んだ",
-      "previous_rank": 5
+      "slug": "2026-11-19-academia",
+      "reason": "自己書き換えとCoT監視の揺らぎ、自己改善と安全評価の綱引きを示す研究",
+      "previous_rank": null
     }
   ]
 }
