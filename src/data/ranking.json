@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-02T23:01:24Z",
-  "period_start": "2026-11-06",
-  "period_end": "2026-12-03",
+  "generated_at": "2026-12-03T23:00:44Z",
+  "period_start": "2026-11-07",
+  "period_end": "2026-12-04",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-01-ai-trends",
-      "reason": "訓練停止の公表で、安全論が実際の開発判断に及んだ転換点",
+      "reason": "OpenAIの訓練停止公表で安全論が開発判断に直結、AI保守の実例も併読価値大",
       "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-11-21-ai-trends",
-      "reason": "調達総額約1,195億ドルの上場完了、AI業界の資金地図が塗り替わる節目",
+      "reason": "史上級IPOで業界の資金地図が一変、創薬ベンチの弱点指摘も見逃せない",
       "previous_rank": 2
     },
     {
       "rank": 3,
-      "slug": "2026-11-06-ai-trends",
-      "reason": "初のCritical判定、サイバー能力が安全審査を追い越し始めた兆候",
-      "previous_rank": 3
+      "slug": "2026-12-03-codex-openai",
+      "reason": "GPT-6がBedrockに上陸、マルチクラウド時代の企業導入を左右する一手",
+      "previous_rank": 4
     },
     {
       "rank": 4,
-      "slug": "2026-12-03-codex-openai",
-      "reason": "BedrockでGPT-6が使えるようになり、企業導入の障壁が大きく下がる",
-      "previous_rank": null
+      "slug": "2026-11-19-academia",
+      "reason": "自己書き換えLLMとCoT監視の揺らぎ、能力と安全評価の綱引きを映す論文群",
+      "previous_rank": 5
     },
     {
       "rank": 5,
-      "slug": "2026-11-19-academia",
-      "reason": "自己書き換えとCoT監視の揺らぎ、自己改善と安全評価の綱引きを示す研究",
+      "slug": "2026-11-11-claude-anthropic",
+      "reason": "Fable 5.2とMythos 5.2の二段構え、上場直前のAnthropicの製品戦略が見える",
       "previous_rank": null
     }
   ]
