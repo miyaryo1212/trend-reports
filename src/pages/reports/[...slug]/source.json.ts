@@ -143,7 +143,14 @@ function parseBody(markdown: string) {
           if (topicItems.length > 0) topic.items = topicItems;
           if (topicLinks.length > 0) topic.sources = topicLinks;
           if (categories.length > 0) topic.reactions = categories;
-          sections.push({ section: sectionTitle, topics: [...(sections.length > 0 && sections[sections.length - 1].section === sectionTitle ? sections.pop().topics : []), topic] });
+          // A section can hold both a list directly under H2 (items) and H3 topics;
+          // the list-only branch below creates it without a topics array.
+          const last = sections[sections.length - 1];
+          if (last && last.section === sectionTitle) {
+            (last.topics ??= []).push(topic);
+          } else {
+            sections.push({ section: sectionTitle, topics: [topic] });
+          }
 
         } else {
           // Content directly under H2 (e.g. ソース section with just links)
