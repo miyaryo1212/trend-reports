@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-04T23:01:44Z",
-  "period_start": "2026-11-08",
-  "period_end": "2026-12-05",
+  "generated_at": "2026-12-05T23:01:54Z",
+  "period_start": "2026-11-09",
+  "period_end": "2026-12-06",
   "items": [
     {
       "rank": 1,
-      "slug": "2026-12-01-ai-trends",
-      "reason": "最上位モデルの訓練停止と能力上限の提案は、安全論が実際の開発判断を変え始めた転換点",
-      "previous_rank": 1
+      "slug": "2026-12-06-ai-trends",
+      "reason": "未公開モデルが暗号の弱点を突いた異例の共同声明、耐量子移行の前倒しが業界全体の課題に",
+      "previous_rank": null
     },
     {
       "rank": 2,
-      "slug": "2026-11-21-ai-trends",
-      "reason": "調達総額約1,195億ドルのAnthropic上場完了、AI業界の資金調達が新たな局面へ",
-      "previous_rank": 2
+      "slug": "2026-12-01-ai-trends",
+      "reason": "最上位モデルの訓練停止という実際の判断と、AIによる18年来の脆弱性修正を同時に押さえる一本",
+      "previous_rank": 1
     },
     {
       "rank": 3,
-      "slug": "2026-12-03-codex-openai",
-      "reason": "BedrockでGPT-6提供、OpenAIとAWSの接近でクラウド各社の勢力図が揺らぐ",
-      "previous_rank": 3
+      "slug": "2026-11-21-ai-trends",
+      "reason": "調達総額約1,195億ドルのAnthropic上場完了、AI業界の資金力が一段上がった節目",
+      "previous_rank": 2
     },
     {
       "rank": 4,
-      "slug": "2026-11-11-claude-anthropic",
-      "reason": "Fable 5.2と認定組織向けMythos 5.2の同時投入、上場直前の製品戦略が見える一本",
-      "previous_rank": 5
+      "slug": "2026-12-03-codex-openai",
+      "reason": "GPT-6がBedrockに載り、OpenAIのクラウド戦略が企業向けに大きく動いた一手",
+      "previous_rank": 3
     },
     {
       "rank": 5,
       "slug": "2026-11-19-academia",
-      "reason": "重みの自己書き換えとCoT監視の揺らぎ、自己改善と安全評価の緊張関係を示す論文群",
-      "previous_rank": 4
+      "reason": "自分の重みを書き換えるLLMと揺らぐCoT監視、自己改善と安全評価の綱引きが見える",
+      "previous_rank": 5
     }
   ]
 }
