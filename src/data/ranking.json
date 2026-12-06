@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-05T23:01:54Z",
-  "period_start": "2026-11-09",
-  "period_end": "2026-12-06",
+  "generated_at": "2026-12-06T23:02:01Z",
+  "period_start": "2026-11-10",
+  "period_end": "2026-12-07",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-06-ai-trends",
-      "reason": "未公開モデルが暗号の弱点を突いた異例の共同声明、耐量子移行の前倒しが業界全体の課題に",
-      "previous_rank": null
+      "reason": "競合2社が暗号の弱点で異例の共同声明、AI能力が安全保障に直結した転換点",
+      "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-12-01-ai-trends",
-      "reason": "最上位モデルの訓練停止という実際の判断と、AIによる18年来の脆弱性修正を同時に押さえる一本",
-      "previous_rank": 1
+      "reason": "最上位モデルの訓練停止を公表、安全論が開発判断を実際に動かした初の事例",
+      "previous_rank": 2
     },
     {
       "rank": 3,
       "slug": "2026-11-21-ai-trends",
-      "reason": "調達総額約1,195億ドルのAnthropic上場完了、AI業界の資金力が一段上がった節目",
-      "previous_rank": 2
+      "reason": "調達総額約1,195億ドルのIPO完了、AI業界の資金力と勢力図を測る節目",
+      "previous_rank": 3
     },
     {
       "rank": 4,
       "slug": "2026-12-03-codex-openai",
-      "reason": "GPT-6がBedrockに載り、OpenAIのクラウド戦略が企業向けに大きく動いた一手",
-      "previous_rank": 3
+      "reason": "GPT-6がBedrockに到来、クラウドの垣根を越える企業導入の地殻変動",
+      "previous_rank": 4
     },
     {
       "rank": 5,
       "slug": "2026-11-19-academia",
-      "reason": "自分の重みを書き換えるLLMと揺らぐCoT監視、自己改善と安全評価の綱引きが見える",
+      "reason": "自己書き換えLLMとCoT監視の揺らぎ、自己改善と安全評価の綱引きを示す研究",
       "previous_rank": 5
     }
   ]
