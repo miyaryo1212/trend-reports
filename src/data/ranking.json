@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-07T23:01:11Z",
-  "period_start": "2026-11-11",
-  "period_end": "2026-12-08",
+  "generated_at": "2026-12-08T23:00:14Z",
+  "period_start": "2026-11-12",
+  "period_end": "2026-12-09",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-06-ai-trends",
-      "reason": "AIが暗号の弱点を突いた異例の共同声明、耐量子移行が一気に現実味を帯びる",
+      "reason": "競合2社が組んで暗号の弱点を報告、AIの安全保障面での影響が現実になった節目",
       "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-12-01-ai-trends",
-      "reason": "最上位モデルの訓練停止を公表、安全論が実際の開発判断を動かした転換点",
+      "reason": "最上位モデルの訓練停止を公表、安全論が実際の開発判断を変えた初の事例",
       "previous_rank": 2
     },
     {
       "rank": 3,
       "slug": "2026-11-21-ai-trends",
-      "reason": "調達総額約1,195億ドルの上場完了、AI業界の資金地図を塗り替える節目",
+      "reason": "約1,195億ドル調達で上場完了、AI業界の資金力と勢力図を測る基準点",
       "previous_rank": 3
     },
     {
       "rank": 4,
       "slug": "2026-12-03-codex-openai",
-      "reason": "GPT-6がBedrockに登場、マルチクラウド化で企業導入の障壁が一段下がる",
+      "reason": "GPT-6がBedrockに載り、企業導入でのクラウドの囲い込みが崩れ始めた",
       "previous_rank": 4
     },
     {
       "rank": 5,
-      "slug": "2026-11-21-academia",
-      "reason": "標準ベンチの高得点が弱点を隠すと実証、評価設計を見直す契機となる一本",
+      "slug": "2026-11-19-academia",
+      "reason": "自分の重みを書き換えるLLMとCoT監視の揺らぎ、自己改善と安全評価の論点が一度に",
       "previous_rank": null
     }
   ]
