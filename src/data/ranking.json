@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-08T23:00:14Z",
-  "period_start": "2026-11-12",
-  "period_end": "2026-12-09",
+  "generated_at": "2026-12-09T23:01:24Z",
+  "period_start": "2026-11-13",
+  "period_end": "2026-12-10",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-06-ai-trends",
-      "reason": "競合2社が組んで暗号の弱点を報告、AIの安全保障面での影響が現実になった節目",
+      "reason": "競合2社が組んだ異例の声明、AIが暗号の安全を揺るがし始めた節目",
       "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-12-01-ai-trends",
-      "reason": "最上位モデルの訓練停止を公表、安全論が実際の開発判断を変えた初の事例",
+      "reason": "最上位モデルの訓練停止を公表、安全論が開発判断を実際に動かした一手",
       "previous_rank": 2
     },
     {
       "rank": 3,
       "slug": "2026-11-21-ai-trends",
-      "reason": "約1,195億ドル調達で上場完了、AI業界の資金力と勢力図を測る基準点",
+      "reason": "調達総額約1,195億ドルの上場完了、AI業界の資金力を塗り替える規模",
       "previous_rank": 3
     },
     {
       "rank": 4,
       "slug": "2026-12-03-codex-openai",
-      "reason": "GPT-6がBedrockに載り、企業導入でのクラウドの囲い込みが崩れ始めた",
+      "reason": "GPT-6がBedrockに載り、企業がクラウドを選ぶ基準が変わり始める",
       "previous_rank": 4
     },
     {
       "rank": 5,
       "slug": "2026-11-19-academia",
-      "reason": "自分の重みを書き換えるLLMとCoT監視の揺らぎ、自己改善と安全評価の論点が一度に",
-      "previous_rank": null
+      "reason": "重みの自己書き換えとCoT監視の揺らぎ、自己改善と安全の綱引きが具体化",
+      "previous_rank": 5
     }
   ]
 }
