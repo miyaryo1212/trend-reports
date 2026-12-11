@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-10T23:00:35Z",
-  "period_start": "2026-11-14",
-  "period_end": "2026-12-11",
+  "generated_at": "2026-12-11T23:00:24Z",
+  "period_start": "2026-11-15",
+  "period_end": "2026-12-12",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-06-ai-trends",
-      "reason": "競合2社が共同で暗号リスクを公表、AIが安全保障の当事者になった転換点",
+      "reason": "競合2社が共同で暗号の弱点を政府に報告した異例の事態で、耐量子移行も現実の期限に",
       "previous_rank": 1
     },
     {
       "rank": 2,
-      "slug": "2026-12-01-ai-trends",
-      "reason": "最上位モデルの訓練停止と能力上限の提案、安全論が開発判断を動かした実例",
-      "previous_rank": 2
+      "slug": "2026-12-12-ai-trends",
+      "reason": "サイバー能力「Critical」評価は、防御への貢献と攻撃悪用リスクの境界線を示す",
+      "previous_rank": null
     },
     {
       "rank": 3,
-      "slug": "2026-11-21-ai-trends",
-      "reason": "約1,195億ドル調達でAnthropic上場完了、フロンティアAIの資本競争が新段階へ",
-      "previous_rank": 3
+      "slug": "2026-12-01-ai-trends",
+      "reason": "最上位モデルの訓練停止を公表し、安全論が実際の開発判断に踏み込んだ転換点",
+      "previous_rank": 2
     },
     {
       "rank": 4,
-      "slug": "2026-12-03-codex-openai",
-      "reason": "GPT-6がBedrockに載り、企業導入でのクラウドの囲い込みが崩れ始める一手",
-      "previous_rank": 4
+      "slug": "2026-11-21-ai-trends",
+      "reason": "調達額約1,195億ドルの上場完了で、AI業界の資金力の構図が塗り替わる節目",
+      "previous_rank": 3
     },
     {
       "rank": 5,
       "slug": "2026-11-19-academia",
-      "reason": "自分の重みを書き換えるLLMとCoT監視の揺らぎ、自己改善と安全評価の衝突を示す",
+      "reason": "重みの自己書き換えとCoT監視の揺らぎで、自己改善と安全評価の緊張関係が具体的に",
       "previous_rank": 5
     }
   ]
