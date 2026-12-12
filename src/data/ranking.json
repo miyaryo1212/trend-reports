@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-11T23:00:24Z",
-  "period_start": "2026-11-15",
-  "period_end": "2026-12-12",
+  "generated_at": "2026-12-12T23:01:46Z",
+  "period_start": "2026-11-16",
+  "period_end": "2026-12-13",
   "items": [
     {
       "rank": 1,
-      "slug": "2026-12-06-ai-trends",
-      "reason": "競合2社が共同で暗号の弱点を政府に報告した異例の事態で、耐量子移行も現実の期限に",
-      "previous_rank": 1
+      "slug": "2026-12-12-ai-trends",
+      "reason": "サイバー能力Critical評価の新旗艦、AIの攻防両面のリスクが現実味を帯びた節目",
+      "previous_rank": 2
     },
     {
       "rank": 2,
-      "slug": "2026-12-12-ai-trends",
-      "reason": "サイバー能力「Critical」評価は、防御への貢献と攻撃悪用リスクの境界線を示す",
-      "previous_rank": null
+      "slug": "2026-12-06-ai-trends",
+      "reason": "競合2社が暗号の弱点で異例の共同声明、耐量子移行を前倒しさせた安全保障の転機",
+      "previous_rank": 1
     },
     {
       "rank": 3,
       "slug": "2026-12-01-ai-trends",
-      "reason": "最上位モデルの訓練停止を公表し、安全論が実際の開発判断に踏み込んだ転換点",
-      "previous_rank": 2
+      "reason": "最上位モデルの訓練停止を公表、安全論が実際の開発判断を動かし始めた象徴的事例",
+      "previous_rank": 3
     },
     {
       "rank": 4,
       "slug": "2026-11-21-ai-trends",
-      "reason": "調達額約1,195億ドルの上場完了で、AI業界の資金力の構図が塗り替わる節目",
-      "previous_rank": 3
+      "reason": "調達総額約1,195億ドルのIPO完了、AIラボの資金力競争が新たな段階に入った記録",
+      "previous_rank": 4
     },
     {
       "rank": 5,
-      "slug": "2026-11-19-academia",
-      "reason": "重みの自己書き換えとCoT監視の揺らぎで、自己改善と安全評価の緊張関係が具体的に",
-      "previous_rank": 5
+      "slug": "2026-11-21-academia",
+      "reason": "標準ベンチの高得点が隠す弱点を64回の事前学習で実証、評価設計を見直す契機に",
+      "previous_rank": null
     }
   ]
 }
