@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-12T23:01:46Z",
-  "period_start": "2026-11-16",
-  "period_end": "2026-12-13",
+  "generated_at": "2026-12-13T23:01:24Z",
+  "period_start": "2026-11-17",
+  "period_end": "2026-12-14",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-12-ai-trends",
-      "reason": "サイバー能力Critical評価の新旗艦、AIの攻防両面のリスクが現実味を帯びた節目",
-      "previous_rank": 2
+      "reason": "サイバー能力Critical判定の新旗艦、攻防の均衡が変わる転換点",
+      "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-12-06-ai-trends",
-      "reason": "競合2社が暗号の弱点で異例の共同声明、耐量子移行を前倒しさせた安全保障の転機",
-      "previous_rank": 1
+      "reason": "競合2社が共同声明、AIが暗号の前提を揺るがす安全保障の新局面",
+      "previous_rank": 2
     },
     {
       "rank": 3,
       "slug": "2026-12-01-ai-trends",
-      "reason": "最上位モデルの訓練停止を公表、安全論が実際の開発判断を動かし始めた象徴的事例",
+      "reason": "訓練停止の公表で、安全論が実際の開発判断を縛り始めた象徴的事例",
       "previous_rank": 3
     },
     {
       "rank": 4,
       "slug": "2026-11-21-ai-trends",
-      "reason": "調達総額約1,195億ドルのIPO完了、AIラボの資金力競争が新たな段階に入った記録",
+      "reason": "史上級の調達額でAnthropic上場完了、資本競争の新たな基準点",
       "previous_rank": 4
     },
     {
       "rank": 5,
-      "slug": "2026-11-21-academia",
-      "reason": "標準ベンチの高得点が隠す弱点を64回の事前学習で実証、評価設計を見直す契機に",
+      "slug": "2026-11-19-academia",
+      "reason": "重みの自己書き換えとCoT監視の揺らぎ、自己改善時代の安全課題",
       "previous_rank": null
     }
   ]
