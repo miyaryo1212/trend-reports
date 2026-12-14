@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-13T23:01:24Z",
-  "period_start": "2026-11-17",
-  "period_end": "2026-12-14",
+  "generated_at": "2026-12-14T23:01:10Z",
+  "period_start": "2026-11-18",
+  "period_end": "2026-12-15",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-12-ai-trends",
-      "reason": "サイバー能力Critical判定の新旗艦、攻防の均衡が変わる転換点",
+      "reason": "新旗艦のサイバー能力が「Critical」に達し、防御にも攻撃にも効く局面へ",
       "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-12-06-ai-trends",
-      "reason": "競合2社が共同声明、AIが暗号の前提を揺るがす安全保障の新局面",
+      "reason": "AIが暗号の弱点を発見し、競合2社が共同声明を出した安全保障上の転機",
       "previous_rank": 2
     },
     {
       "rank": 3,
       "slug": "2026-12-01-ai-trends",
-      "reason": "訓練停止の公表で、安全論が実際の開発判断を縛り始めた象徴的事例",
+      "reason": "訓練停止の公表と能力上限の提案で、安全論が開発判断に結びついた",
       "previous_rank": 3
     },
     {
       "rank": 4,
-      "slug": "2026-11-21-ai-trends",
-      "reason": "史上級の調達額でAnthropic上場完了、資本競争の新たな基準点",
-      "previous_rank": 4
+      "slug": "2026-12-15-ai-trends",
+      "reason": "画面を見て任せるSkydiveで、チャットからPC操作代行への移行が始まった",
+      "previous_rank": null
     },
     {
       "rank": 5,
-      "slug": "2026-11-19-academia",
-      "reason": "重みの自己書き換えとCoT監視の揺らぎ、自己改善時代の安全課題",
-      "previous_rank": null
+      "slug": "2026-11-21-ai-trends",
+      "reason": "約1,195億ドル調達のAnthropic上場は、AI資本競争の新たな基準点",
+      "previous_rank": 4
     }
   ]
 }
