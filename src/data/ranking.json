@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-14T23:01:10Z",
-  "period_start": "2026-11-18",
-  "period_end": "2026-12-15",
+  "generated_at": "2026-12-15T23:00:10Z",
+  "period_start": "2026-11-19",
+  "period_end": "2026-12-16",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-12-ai-trends",
-      "reason": "新旗艦のサイバー能力が「Critical」に達し、防御にも攻撃にも効く局面へ",
+      "reason": "サイバー能力「Critical」の新旗艦と各社のリスク評価引き上げが重なった転換点",
       "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-12-06-ai-trends",
-      "reason": "AIが暗号の弱点を発見し、競合2社が共同声明を出した安全保障上の転機",
+      "reason": "AIが暗号の弱点を発見、競合2社の共同声明は安全保障の新局面を示す",
       "previous_rank": 2
     },
     {
       "rank": 3,
       "slug": "2026-12-01-ai-trends",
-      "reason": "訓練停止の公表と能力上限の提案で、安全論が開発判断に結びついた",
+      "reason": "訓練停止と能力上限の提案、安全論が開発判断に直結し始めた象徴",
       "previous_rank": 3
     },
     {
       "rank": 4,
-      "slug": "2026-12-15-ai-trends",
-      "reason": "画面を見て任せるSkydiveで、チャットからPC操作代行への移行が始まった",
-      "previous_rank": null
+      "slug": "2026-11-21-ai-trends",
+      "reason": "調達総額約1,195億ドルの上場完了、AI業界の資金力を塗り替える節目",
+      "previous_rank": 5
     },
     {
       "rank": 5,
-      "slug": "2026-11-21-ai-trends",
-      "reason": "約1,195億ドル調達のAnthropic上場は、AI資本競争の新たな基準点",
+      "slug": "2026-12-15-ai-trends",
+      "reason": "画面を見てPCを操るSkydive、AIに「任せる」体験への移行を告げる一手",
       "previous_rank": 4
     }
   ]
