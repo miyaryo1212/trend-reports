@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-17T23:01:15Z",
-  "period_start": "2026-11-21",
-  "period_end": "2026-12-18",
+  "generated_at": "2026-12-18T23:01:15Z",
+  "period_start": "2026-11-22",
+  "period_end": "2026-12-19",
   "items": [
     {
       "rank": 1,
-      "slug": "2026-12-06-ai-trends",
-      "reason": "AIが暗号の弱点を発見し、競合2社が共同声明を出した異例の安全保障案件",
-      "previous_rank": 1
+      "slug": "2026-12-12-ai-trends",
+      "reason": "新フラッグシップのサイバー能力が初のCritical評価、攻防両面の転換点",
+      "previous_rank": 2
     },
     {
       "rank": 2,
-      "slug": "2026-12-12-ai-trends",
-      "reason": "GPT-6.3 Astraのサイバー能力がCritical評価、攻防の境界が変わる転換点",
-      "previous_rank": 2
+      "slug": "2026-12-06-ai-trends",
+      "reason": "競合2社が共同で暗号の弱点を報告、AIが安全保障を動かす異例の局面",
+      "previous_rank": 1
     },
     {
       "rank": 3,
       "slug": "2026-12-01-ai-trends",
-      "reason": "最上位モデルの訓練停止を公表、安全論が開発判断を実際に動かした一報",
+      "reason": "最上位モデルの訓練停止を公表、安全論が実際の開発判断に及んだ一件",
       "previous_rank": 3
     },
     {
       "rank": 4,
       "slug": "2026-12-15-ai-trends",
-      "reason": "画面を見て操作するSkydive、チャットAIがPC操作代行へ踏み出す節目",
-      "previous_rank": 5
+      "reason": "画面を見てPCを操作するSkydive、AIに聞く時代から任せる時代へ",
+      "previous_rank": 4
     },
     {
       "rank": 5,
-      "slug": "2026-11-21-ai-trends",
-      "reason": "約935億ドル調達のAnthropic上場、AI業界の資金地図を塗り替える節目",
-      "previous_rank": 4
+      "slug": "2026-12-03-codex-openai",
+      "reason": "BedrockでGPT-6提供開始、企業がOpenAIを導入する際の障壁を下げる提携拡大",
+      "previous_rank": null
     }
   ]
 }
