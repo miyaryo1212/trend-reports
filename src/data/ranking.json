@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-18T23:01:15Z",
-  "period_start": "2026-11-22",
-  "period_end": "2026-12-19",
+  "generated_at": "2026-12-19T23:01:09Z",
+  "period_start": "2026-11-23",
+  "period_end": "2026-12-20",
   "items": [
     {
       "rank": 1,
-      "slug": "2026-12-12-ai-trends",
-      "reason": "新フラッグシップのサイバー能力が初のCritical評価、攻防両面の転換点",
-      "previous_rank": 2
+      "slug": "2026-12-20-claude-anthropic",
+      "reason": "利用制限から学習時期まで踏み込む安全策、業界の自主規制の新たな基準点",
+      "previous_rank": null
     },
     {
       "rank": 2,
       "slug": "2026-12-06-ai-trends",
-      "reason": "競合2社が共同で暗号の弱点を報告、AIが安全保障を動かす異例の局面",
-      "previous_rank": 1
+      "reason": "未公開モデルが暗号の弱点を発見、競合2社が共同声明を出した異例の事態",
+      "previous_rank": 2
     },
     {
       "rank": 3,
-      "slug": "2026-12-01-ai-trends",
-      "reason": "最上位モデルの訓練停止を公表、安全論が実際の開発判断に及んだ一件",
-      "previous_rank": 3
+      "slug": "2026-12-12-ai-trends",
+      "reason": "サイバー能力「Critical」評価の新旗艦、AIの攻防の均衡が変わる節目",
+      "previous_rank": 1
     },
     {
       "rank": 4,
-      "slug": "2026-12-15-ai-trends",
-      "reason": "画面を見てPCを操作するSkydive、AIに聞く時代から任せる時代へ",
-      "previous_rank": 4
+      "slug": "2026-12-01-ai-trends",
+      "reason": "最上位モデルの訓練停止を公表、安全論が開発判断を左右し始めた転換点",
+      "previous_rank": 3
     },
     {
       "rank": 5,
-      "slug": "2026-12-03-codex-openai",
-      "reason": "BedrockでGPT-6提供開始、企業がOpenAIを導入する際の障壁を下げる提携拡大",
-      "previous_rank": null
+      "slug": "2026-12-15-ai-trends",
+      "reason": "画面を見てPCを操作するSkydive、「聞くAI」から「任せるAI」への一歩",
+      "previous_rank": 4
     }
   ]
 }
