@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-19T23:01:09Z",
-  "period_start": "2026-11-23",
-  "period_end": "2026-12-20",
+  "generated_at": "2026-12-20T23:01:11Z",
+  "period_start": "2026-11-24",
+  "period_end": "2026-12-21",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-20-claude-anthropic",
-      "reason": "利用制限から学習時期まで踏み込む安全策、業界の自主規制の新たな基準点",
-      "previous_rank": null
+      "reason": "安全策をモデル能力と学習時期にまで広げた、業界の先例となりうる自主規制",
+      "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-12-06-ai-trends",
-      "reason": "未公開モデルが暗号の弱点を発見、競合2社が共同声明を出した異例の事態",
+      "reason": "未公開モデルが暗号の弱点を発見、AIが安全保障の当事者になった異例の共同声明",
       "previous_rank": 2
     },
     {
       "rank": 3,
       "slug": "2026-12-12-ai-trends",
-      "reason": "サイバー能力「Critical」評価の新旗艦、AIの攻防の均衡が変わる節目",
-      "previous_rank": 1
+      "reason": "新フラッグシップのサイバー能力がCritical評価、攻防両面で節目となる発表",
+      "previous_rank": 3
     },
     {
       "rank": 4,
       "slug": "2026-12-01-ai-trends",
-      "reason": "最上位モデルの訓練停止を公表、安全論が開発判断を左右し始めた転換点",
-      "previous_rank": 3
+      "reason": "訓練停止の公表で安全論が実際の開発判断へ、上限基準の行方に注目",
+      "previous_rank": 4
     },
     {
       "rank": 5,
       "slug": "2026-12-15-ai-trends",
-      "reason": "画面を見てPCを操作するSkydive、「聞くAI」から「任せるAI」への一歩",
-      "previous_rank": 4
+      "reason": "画面を見てPCを操作するSkydive、AIに任せる体験への転換点となるか",
+      "previous_rank": 5
     }
   ]
 }
