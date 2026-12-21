@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-20T23:01:11Z",
-  "period_start": "2026-11-24",
-  "period_end": "2026-12-21",
+  "generated_at": "2026-12-21T23:00:39Z",
+  "period_start": "2026-11-25",
+  "period_end": "2026-12-22",
   "items": [
     {
       "rank": 1,
-      "slug": "2026-12-20-claude-anthropic",
-      "reason": "安全策をモデル能力と学習時期にまで広げた、業界の先例となりうる自主規制",
-      "previous_rank": 1
+      "slug": "2026-12-22-claude-anthropic",
+      "reason": "Opus/Sonnet 5.6が既定モデルに、憲法v2も同時公開でAnthropicの方向性が一望できる",
+      "previous_rank": null
     },
     {
       "rank": 2,
-      "slug": "2026-12-06-ai-trends",
-      "reason": "未公開モデルが暗号の弱点を発見、AIが安全保障の当事者になった異例の共同声明",
-      "previous_rank": 2
-    },
-    {
-      "rank": 3,
       "slug": "2026-12-12-ai-trends",
-      "reason": "新フラッグシップのサイバー能力がCritical評価、攻防両面で節目となる発表",
+      "reason": "サイバー能力「Critical」のGPT-6.3 Astra、攻防の均衡が動く転換点",
       "previous_rank": 3
     },
     {
+      "rank": 3,
+      "slug": "2026-12-20-claude-anthropic",
+      "reason": "AI研究支援の遮断と事前学習延期、自主規制が開発判断に及んだ先例",
+      "previous_rank": 1
+    },
+    {
       "rank": 4,
-      "slug": "2026-12-01-ai-trends",
-      "reason": "訓練停止の公表で安全論が実際の開発判断へ、上限基準の行方に注目",
-      "previous_rank": 4
+      "slug": "2026-12-06-ai-trends",
+      "reason": "未公開モデルが暗号の弱点を発見、ライバル2社の異例の共同声明は必読",
+      "previous_rank": 2
     },
     {
       "rank": 5,
-      "slug": "2026-12-15-ai-trends",
-      "reason": "画面を見てPCを操作するSkydive、AIに任せる体験への転換点となるか",
-      "previous_rank": 5
+      "slug": "2026-12-01-ai-trends",
+      "reason": "OpenAIの訓練停止公表と能力上限の提案、安全論が実際の行動に移った瞬間",
+      "previous_rank": 4
     }
   ]
 }
