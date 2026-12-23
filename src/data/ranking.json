@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-22T23:01:26Z",
-  "period_start": "2026-11-26",
-  "period_end": "2026-12-23",
+  "generated_at": "2026-12-23T23:00:05Z",
+  "period_start": "2026-11-27",
+  "period_end": "2026-12-24",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-06-ai-trends",
-      "reason": "未公開モデルが暗号の弱点を発見、競合2社の異例の共同声明で安全保障の局面が変わる",
-      "previous_rank": 4
+      "reason": "未公開モデルが暗号の弱点を発見、競合2社の共同声明は安全保障の転換点",
+      "previous_rank": 1
     },
     {
       "rank": 2,
-      "slug": "2026-12-20-claude-anthropic",
-      "reason": "AI研究能力そのものを抑える前例、自主規制が学習計画まで及んだ転換点",
+      "slug": "2026-12-12-ai-trends",
+      "reason": "サイバー能力Critical評価のGPT-6.3 Astra、攻防両面で脅威の水準が変わった",
       "previous_rank": 3
     },
     {
       "rank": 3,
-      "slug": "2026-12-12-ai-trends",
-      "reason": "新旗艦のサイバー能力がCritical判定、攻防の敷居が同時に動いた一本",
-      "previous_rank": 2
+      "slug": "2026-12-22-claude-anthropic",
+      "reason": "Opus/Sonnet 5.6と憲法v2が同時に登場、既定モデルの切り替えで運用にも波及",
+      "previous_rank": 4
     },
     {
       "rank": 4,
-      "slug": "2026-12-22-claude-anthropic",
-      "reason": "Opus 5.6と憲法v2が同日に登場、性能と規範の両面で基準が更新",
-      "previous_rank": 1
+      "slug": "2026-12-20-claude-anthropic",
+      "reason": "AI研究支援の遮断と事前学習延期、自主規制を能力設計まで広げた異例の一手",
+      "previous_rank": 2
     },
     {
       "rank": 5,
       "slug": "2026-12-01-ai-trends",
-      "reason": "OpenAIの訓練停止公表で、安全論が開発判断に直結し始めた起点",
+      "reason": "OpenAIの訓練停止公表と能力上限の提案、安全論が開発判断を動かし始めた",
       "previous_rank": 5
     }
   ]
