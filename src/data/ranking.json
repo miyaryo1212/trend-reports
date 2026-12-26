@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-25T23:00:15Z",
-  "period_start": "2026-11-29",
-  "period_end": "2026-12-26",
+  "generated_at": "2026-12-26T23:00:25Z",
+  "period_start": "2026-11-30",
+  "period_end": "2026-12-27",
   "items": [
     {
       "rank": 1,
-      "slug": "2026-12-06-ai-trends",
-      "reason": "競合2社が組んで暗号の弱点を政府に報告した異例の事態、安全保障の転換点",
-      "previous_rank": 1
+      "slug": "2026-12-20-claude-anthropic",
+      "reason": "AI研究支援の遮断と事前学習延期、自主規制を開発判断まで広げた先例",
+      "previous_rank": 3
     },
     {
       "rank": 2,
-      "slug": "2026-12-22-claude-anthropic",
-      "reason": "Opus/Sonnet 5.6と憲法v2が同時に来た、モデルと規範の両面で重要な更新",
-      "previous_rank": 4
+      "slug": "2026-12-06-ai-trends",
+      "reason": "未公開モデルが暗号の弱点を発見、競合2社の共同声明が異例の重さ",
+      "previous_rank": 1
     },
     {
       "rank": 3,
-      "slug": "2026-12-20-claude-anthropic",
-      "reason": "AI研究支援の遮断と事前学習延期、自主規制を学習そのものに広げた先例",
-      "previous_rank": 2
+      "slug": "2026-12-12-ai-trends",
+      "reason": "サイバー能力「Critical」の新旗艦、AIが攻防の均衡を変えつつある",
+      "previous_rank": 4
     },
     {
       "rank": 4,
-      "slug": "2026-12-12-ai-trends",
-      "reason": "サイバー能力「Critical」の新旗艦、防御の力と攻撃リスクが同時に表面化",
-      "previous_rank": 3
+      "slug": "2026-12-22-claude-anthropic",
+      "reason": "Opus/Sonnet 5.6と憲法v2、新モデルと行動規範が同時に動いた節目",
+      "previous_rank": 2
     },
     {
       "rank": 5,
       "slug": "2026-12-15-ai-trends",
-      "reason": "画面を見てPCを操作するSkydive、AIに尋ねる時代から任せる時代へ",
-      "previous_rank": null
+      "reason": "画面を見てPCを操作するSkydive、「聞くAI」から「任せるAI」へ",
+      "previous_rank": 5
     }
   ]
 }
