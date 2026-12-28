@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-27T23:01:41Z",
-  "period_start": "2026-12-01",
-  "period_end": "2026-12-28",
+  "generated_at": "2026-12-28T23:00:46Z",
+  "period_start": "2026-12-02",
+  "period_end": "2026-12-29",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-06-ai-trends",
-      "reason": "未公開モデルが暗号の弱点を発見、競合2社の共同声明は安全保障の転換点",
-      "previous_rank": 2
+      "reason": "未公開モデルが暗号の弱点を発見、競合2社が共同で動いた異例の安全保障案件",
+      "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-12-20-claude-anthropic",
-      "reason": "利用制限から事前学習延期まで、自主規制を能力そのものに及ぼした先例",
-      "previous_rank": 1
+      "reason": "研究支援の遮断と事前学習延期、フロンティア企業が自ら踏んだブレーキの重み",
+      "previous_rank": 2
     },
     {
       "rank": 3,
       "slug": "2026-12-12-ai-trends",
-      "reason": "サイバー能力「Critical」評価とFirefox146件、攻防の均衡が揺らぐ兆し",
+      "reason": "サイバー能力「Critical」の新旗艦、防御と攻撃の境界が揺らぐ転換点",
       "previous_rank": 3
     },
     {
       "rank": 4,
       "slug": "2026-12-22-claude-anthropic",
-      "reason": "Claude 5.6世代と憲法v2、既定モデル切替で現場運用にも直結する更新",
+      "reason": "5.6世代の既定化と憲法v2、性能より規範の書き換えに注目すべき一本",
       "previous_rank": 4
     },
     {
       "rank": 5,
-      "slug": "2026-12-01-ai-trends",
-      "reason": "OpenAIの訓練停止公表、安全論が実際の開発判断に踏み込んだ月初の号砲",
+      "slug": "2026-12-15-ai-trends",
+      "reason": "「聞くAI」から「画面を任せるAI」へ、デスクトップ操作の主戦場化を告げる",
       "previous_rank": null
     }
   ]
