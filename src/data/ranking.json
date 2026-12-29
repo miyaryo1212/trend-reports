@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-28T23:00:46Z",
-  "period_start": "2026-12-02",
-  "period_end": "2026-12-29",
+  "generated_at": "2026-12-29T23:00:14Z",
+  "period_start": "2026-12-03",
+  "period_end": "2026-12-30",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-06-ai-trends",
-      "reason": "未公開モデルが暗号の弱点を発見、競合2社が共同で動いた異例の安全保障案件",
+      "reason": "未公開AIが暗号の弱点を発見、競合2社が共同で動いた異例の安全保障案件",
       "previous_rank": 1
     },
     {
       "rank": 2,
       "slug": "2026-12-20-claude-anthropic",
-      "reason": "研究支援の遮断と事前学習延期、フロンティア企業が自ら踏んだブレーキの重み",
+      "reason": "能力そのものを抑え事前学習も延期、自主規制の線引きを示した先例",
       "previous_rank": 2
     },
     {
       "rank": 3,
       "slug": "2026-12-12-ai-trends",
-      "reason": "サイバー能力「Critical」の新旗艦、防御と攻撃の境界が揺らぐ転換点",
+      "reason": "新旗艦のサイバー能力が初の「Critical」、攻防の均衡が変わる節目",
       "previous_rank": 3
     },
     {
       "rank": 4,
       "slug": "2026-12-22-claude-anthropic",
-      "reason": "5.6世代の既定化と憲法v2、性能より規範の書き換えに注目すべき一本",
+      "reason": "5.6世代と憲法v2が同時公開、性能と規範の両面で年末最大の更新",
       "previous_rank": 4
     },
     {
       "rank": 5,
       "slug": "2026-12-15-ai-trends",
-      "reason": "「聞くAI」から「画面を任せるAI」へ、デスクトップ操作の主戦場化を告げる",
-      "previous_rank": null
+      "reason": "画面を見てPCを操作するSkydive、「聞くAI」から「任せるAI」への転換点",
+      "previous_rank": 5
     }
   ]
 }
