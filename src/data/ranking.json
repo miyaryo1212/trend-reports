@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-29T23:00:14Z",
-  "period_start": "2026-12-03",
-  "period_end": "2026-12-30",
+  "generated_at": "2026-12-31T23:01:46Z",
+  "period_start": "2026-12-05",
+  "period_end": "2027-01-01",
   "items": [
     {
       "rank": 1,
       "slug": "2026-12-06-ai-trends",
-      "reason": "未公開AIが暗号の弱点を発見、競合2社が共同で動いた異例の安全保障案件",
+      "reason": "競合2社が異例の共同声明、AIが暗号の前提を揺るがし耐量子移行を急がせる転換点",
       "previous_rank": 1
     },
     {
       "rank": 2,
-      "slug": "2026-12-20-claude-anthropic",
-      "reason": "能力そのものを抑え事前学習も延期、自主規制の線引きを示した先例",
-      "previous_rank": 2
+      "slug": "2026-12-12-ai-trends",
+      "reason": "サイバー能力「Critical」評価の旗艦モデル公開、攻防両面の現在地を測る必読回",
+      "previous_rank": 3
     },
     {
       "rank": 3,
-      "slug": "2026-12-12-ai-trends",
-      "reason": "新旗艦のサイバー能力が初の「Critical」、攻防の均衡が変わる節目",
-      "previous_rank": 3
+      "slug": "2026-12-20-claude-anthropic",
+      "reason": "AI研究支援の遮断と事前学習延期、開発企業が自ら減速を選んだ重い先例",
+      "previous_rank": 2
     },
     {
       "rank": 4,
       "slug": "2026-12-22-claude-anthropic",
-      "reason": "5.6世代と憲法v2が同時公開、性能と規範の両面で年末最大の更新",
+      "reason": "Opus 5.6世代への移行と憲法v2を一望、既定モデル変更の実務影響も押さえたい",
       "previous_rank": 4
     },
     {
       "rank": 5,
       "slug": "2026-12-15-ai-trends",
-      "reason": "画面を見てPCを操作するSkydive、「聞くAI」から「任せるAI」への転換点",
+      "reason": "「聞くAI」から「画面を見て任せるAI」へ、Skydiveが示すPC操作の次の標準形",
       "previous_rank": 5
     }
   ]
