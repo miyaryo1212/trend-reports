@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-31T23:01:46Z",
-  "period_start": "2026-12-05",
-  "period_end": "2027-01-01",
+  "generated_at": "2027-01-01T23:00:11Z",
+  "period_start": "2026-12-06",
+  "period_end": "2027-01-02",
   "items": [
     {
       "rank": 1,
-      "slug": "2026-12-06-ai-trends",
-      "reason": "競合2社が異例の共同声明、AIが暗号の前提を揺るがし耐量子移行を急がせる転換点",
-      "previous_rank": 1
+      "slug": "2026-12-12-ai-trends",
+      "reason": "サイバー能力「Critical」到達、攻防両面でAIの転換点を示す必読の一本",
+      "previous_rank": 2
     },
     {
       "rank": 2,
-      "slug": "2026-12-12-ai-trends",
-      "reason": "サイバー能力「Critical」評価の旗艦モデル公開、攻防両面の現在地を測る必読回",
-      "previous_rank": 3
+      "slug": "2026-12-06-ai-trends",
+      "reason": "未公開モデルが暗号の弱点を発見、競合2社の異例の共同声明が示す重み",
+      "previous_rank": 1
     },
     {
       "rank": 3,
       "slug": "2026-12-20-claude-anthropic",
-      "reason": "AI研究支援の遮断と事前学習延期、開発企業が自ら減速を選んだ重い先例",
-      "previous_rank": 2
+      "reason": "AI研究支援の制限と事前学習延期、自主規制の線引きを問う業界の先例",
+      "previous_rank": 3
     },
     {
       "rank": 4,
       "slug": "2026-12-22-claude-anthropic",
-      "reason": "Opus 5.6世代への移行と憲法v2を一望、既定モデル変更の実務影響も押さえたい",
+      "reason": "既定モデル交代と憲法v2が同時到来、実務への波及を押さえる基点",
       "previous_rank": 4
     },
     {
       "rank": 5,
       "slug": "2026-12-15-ai-trends",
-      "reason": "「聞くAI」から「画面を見て任せるAI」へ、Skydiveが示すPC操作の次の標準形",
+      "reason": "「聞くAI」から「画面を見て任せるAI」へ、PC操作の体験が変わる節目",
       "previous_rank": 5
     }
   ]
